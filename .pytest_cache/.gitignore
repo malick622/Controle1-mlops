@@ -1,0 +1,7 @@
+.venv/
+.venv312/
+data/
+models/
+artifacts/
+__pycache__/
+.pytest_cache/

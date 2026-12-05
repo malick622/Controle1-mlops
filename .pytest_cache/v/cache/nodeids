@@ -1,0 +1,4 @@
+[
+  "tests/test_data.py::test_dataset_valide",
+  "tests/test_data.py::test_valeur_manquante_detectee"
+]
